@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+.vite
+
+# debug scripts (kept locally, not pushed)
+validate-user.mjs
+check-spacing.mjs
+check-spacing-impact.mjs
